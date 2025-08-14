@@ -1,0 +1,37 @@
+.settings-container {
+  padding: 20px;
+  background-color: #FFF0FC;
+  border-radius: 16px;
+  min-height: 100vh;
+  color: #000000;
+}
+
+.hidden-file-input {
+  display: none;
+}
+
+
+.toggle-switch {
+  position: relative;
+  border-radius: 50px;
+  width: 44px;
+  height: 24px;
+  background-color: #ccc;
+  transition: background-color 0.3s;
+  cursor: pointer;
+}
+
+.toggle-switch.active {
+  background-color: #a11d33;
+}
+
+.toggle-circle {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  background-color: white;
+  border-radius: 50%;
+  transition: left 0.25s;
+}

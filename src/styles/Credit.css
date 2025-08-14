@@ -1,0 +1,48 @@
+/* src/components/Credit.css */
+
+/* Summary Cards */
+.credit-container {
+  padding: 20px;
+  background-color: #FFF0FC;
+  border-radius: 16px;
+  min-height: 100vh;
+}
+
+.credit-card {
+  text-align: center;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+.credit-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #000000;
+}
+
+.credit-card .icon {
+  margin-bottom: 0.5rem;
+}
+
+/* Buy Credit Button */
+.buy-credit-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Credit History Table Card */
+.credit-history-card {
+  margin-top: 3rem;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+.credit-history-card .card-header {
+  font-weight: 600;
+}
+
+/* Table Empty Message */
+.table-empty {
+  text-align: center;
+  color: #6c757d;
+}

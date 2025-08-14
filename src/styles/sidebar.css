@@ -1,0 +1,66 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  height: 100vh;
+  position: relative;
+  transition: width 0.3s, background-color 0.3s;
+  border-right: 1px solid #dee2e6;
+  color: #000;
+}
+
+.sidebar.collapsed { width: 80px; }
+.sidebar.expanded { width: 250px; }
+
+.nav-items {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex-grow: 1;
+}
+
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #000;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.sidebar-item:hover { background-color: #fff0fc; }
+.sidebar-item.active { background-color: #fff0fc; }
+
+.sidebar-collapse {
+  padding: 0.75rem;
+  cursor: pointer;
+  user-select: none;
+  text-align: center;
+  background-color: #DEBAD7;
+  font-weight: 700;
+  font-size: 1rem;
+  position: sticky;
+  bottom: 0;
+  width: 100%;
+  border-radius: 6px;
+  color: #000;
+}
+
+.sidebar-collapse .sidebar-collapsed-icon { font-size: 1.25rem; color: #6c757d; }
+.sidebar-collapse .sidebar-expanded-content .fw-bold { font-size: 1.1rem; }
+.sidebar-collapse .sidebar-expanded-content { font-size: 0.9rem; }
+
+/* Dark Mode Overrides */
+body.dark-mode .sidebar {
+  background-color: #1a1a1a !important;
+  color: #ffffff !important;
+  border-right-color: #333333 !important;
+}
+body.dark-mode .sidebar-item { color: #ffffff !important; }
+body.dark-mode .sidebar-item.active,
+body.dark-mode .sidebar-item:hover { background-color: #333333 !important; }
+body.dark-mode .sidebar-collapse { background-color: #1a1a1a !important; color: #ffffff !important; }

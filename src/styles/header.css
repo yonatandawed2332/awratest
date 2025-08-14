@@ -1,0 +1,87 @@
+/* Light Mode default */
+body {
+  transition: all 0.3s ease;
+}
+
+.custom-navbar {
+  transition: all 0.3s ease;
+  color: #000000;
+}
+
+.custom-navbar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.custom-navbar-brand {
+  color: #9E00DB;
+}
+
+.navbar-logo {
+  width: 50px;
+  height: 50px;
+  margin-right: 8px;
+  border-radius: 8px;
+}
+
+.contact-info {
+  color: #000000;
+}
+
+.custom-btn {
+  color: #000000;
+}
+
+.right-section .dropdown-menu {
+  min-width: 180px;
+}
+
+.color-picker-menu {
+  min-width: 180px;
+}
+
+.profile-icon {
+  color: #000000;
+}
+
+/* Dark Mode Styles */
+body.dark-mode {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+body.dark-mode .custom-navbar {
+  background-color: #000000 !important;
+  color: #ffffff;
+}
+
+body.dark-mode .custom-navbar .custom-navbar-brand,
+body.dark-mode .custom-btn,
+body.dark-mode .contact-info,
+body.dark-mode .profile-icon {
+  color: #ffffff !important;
+}
+
+body.dark-mode .dropdown-menu {
+  background-color: #1a1a1a !important;
+  color: #ffffff;
+}
+
+body.dark-mode .dropdown-item {
+  color: #ffffff !important;
+}
+
+body.dark-mode .dropdown-item:hover {
+  background-color: #333333;
+}
+
+body.dark-mode .color-picker-menu {
+  background-color: #1a1a1a !important;
+}
+
+body.dark-mode .btn-light {
+  background-color: #333333 !important;
+  color: #ffffff !important;
+  border-color: #555555 !important;
+}
