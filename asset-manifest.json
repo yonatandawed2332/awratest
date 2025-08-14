@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/awratest/static/css/main.836ae8e7.css",
+    "main.js": "/awratest/static/js/main.29f0f874.js",
+    "static/js/453.3d703151.chunk.js": "/awratest/static/js/453.3d703151.chunk.js",
+    "static/media/bootstrap-icons.woff?": "/awratest/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/bootstrap-icons.woff2?": "/awratest/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "static/media/awra.png": "/awratest/static/media/awra.cd2a18f2b4eb024ed939.png",
+    "index.html": "/awratest/index.html",
+    "main.836ae8e7.css.map": "/awratest/static/css/main.836ae8e7.css.map",
+    "main.29f0f874.js.map": "/awratest/static/js/main.29f0f874.js.map",
+    "453.3d703151.chunk.js.map": "/awratest/static/js/453.3d703151.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.836ae8e7.css",
+    "static/js/main.29f0f874.js"
+  ]
+}
